@@ -36,7 +36,8 @@ class DNAPalindromeTM:
 
     def _build_transitions(self):
         """
-        Builds the transition function delta
+        Builds the transition function delta:
+        (current_state, read_symbol) -> (next_state, write_symbol, move_dir)
         """
         delta = {}
         non_blank = ["A", "T", "G", "C", self.MARK]

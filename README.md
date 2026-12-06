@@ -21,6 +21,15 @@ The simulator:
 | Input alphabet Σ | `A`, `T`, `G`, `C` |
 | Tape alphabet Γ | `A`, `T`, `G`, `C`, `X` (marker), `_` (blank) |
 | Start state | `q0` |
-| Accept state | `q_accept` |
-| Reject state | `q_reject` |
+| Accept state | `q10` |
+| Reject state | `q11` |
 | Number of states | 12 (including the reject state) |
+
+## Requirements
+-Python 3.8 or higher
+
+## How to Run
+- Clone or unzip project folder and navigate to it:
+    cd TM-DNA-Palindrome
+
+- python tm_dna_palindrome.py to run

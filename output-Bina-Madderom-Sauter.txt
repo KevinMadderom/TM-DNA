@@ -1,0 +1,332 @@
+=== Test 01: Input = 'AT' (Expected: ACCEPT) ===
+ Step 00: q0AT
+ Step 01: Xq1T
+ Step 02: XTq1_
+ Step 03: Xq5T_
+ Step 04: q9XX_
+ Step 05: q9_XX_
+ Step 06: _q0XX_
+ Step 07: _Xq0X_
+ Step 08: _XXq0_
+ Step 09: _XX_q10_
+ ('AT', ACCEPT, Valid complementary palindrome)
+
+=== Test 02: Input = 'GC' (Expected: ACCEPT) ===
+ Step 00: q0GC
+ Step 01: Xq3C
+ Step 02: XCq3_
+ Step 03: Xq7C_
+ Step 04: q9XX_
+ Step 05: q9_XX_
+ Step 06: _q0XX_
+ Step 07: _Xq0X_
+ Step 08: _XXq0_
+ Step 09: _XX_q10_
+ ('GC', ACCEPT, Valid complementary palindrome)
+
+=== Test 03: Input = 'AA' (Expected: REJECT) ===
+ Step 00: q0AA
+ Step 01: Xq1A
+ Step 02: XAq1_
+ Step 03: Xq5A_
+ Step 04: XAq11_
+ ('AA', REJECT, Unpaired base: expected complement 'T', found 'A')
+
+=== Test 04: Input = 'ACGT' (Expected: ACCEPT) ===
+ Step 00: q0ACGT
+ Step 01: Xq1CGT
+ Step 02: XCq1GT
+ Step 03: XCGq1T
+ Step 04: XCGTq1_
+ Step 05: XCGq5T_
+ Step 06: XCq9GX_
+ Step 07: Xq9CGX_
+ Step 08: q9XCGX_
+ Step 09: q9_XCGX_
+ Step 10: _q0XCGX_
+ Step 11: _Xq0CGX_
+ Step 12: _XXq4GX_
+ Step 13: _XXGq4X_
+ Step 14: _XXGXq4_
+ Step 15: _XXGq8X_
+ Step 16: _XXq8GX_
+ Step 17: _Xq9XXX_
+ Step 18: _q9XXXX_
+ Step 19: q9_XXXX_
+ Step 20: _q0XXXX_
+ Step 21: _Xq0XXX_
+ Step 22: _XXq0XX_
+ Step 23: _XXXq0X_
+ Step 24: _XXXXq0_
+ Step 25: _XXXX_q10_
+ ('ACGT', ACCEPT, Valid complementary palindrome)
+
+=== Test 05: Input = 'ATAT' (Expected: ACCEPT) ===
+ Step 00: q0ATAT
+ Step 01: Xq1TAT
+ Step 02: XTq1AT
+ Step 03: XTAq1T
+ Step 04: XTATq1_
+ Step 05: XTAq5T_
+ Step 06: XTq9AX_
+ Step 07: Xq9TAX_
+ Step 08: q9XTAX_
+ Step 09: q9_XTAX_
+ Step 10: _q0XTAX_
+ Step 11: _Xq0TAX_
+ Step 12: _XXq2AX_
+ Step 13: _XXAq2X_
+ Step 14: _XXAXq2_
+ Step 15: _XXAq6X_
+ Step 16: _XXq6AX_
+ Step 17: _Xq9XXX_
+ Step 18: _q9XXXX_
+ Step 19: q9_XXXX_
+ Step 20: _q0XXXX_
+ Step 21: _Xq0XXX_
+ Step 22: _XXq0XX_
+ Step 23: _XXXq0X_
+ Step 24: _XXXXq0_
+ Step 25: _XXXX_q10_
+ ('ATAT', ACCEPT, Valid complementary palindrome)
+
+=== Test 06: Input = 'GCGC' (Expected: ACCEPT) ===
+ Step 00: q0GCGC
+ Step 01: Xq3CGC
+ Step 02: XCq3GC
+ Step 03: XCGq3C
+ Step 04: XCGCq3_
+ Step 05: XCGq7C_
+ Step 06: XCq9GX_
+ Step 07: Xq9CGX_
+ Step 08: q9XCGX_
+ Step 09: q9_XCGX_
+ Step 10: _q0XCGX_
+ Step 11: _Xq0CGX_
+ Step 12: _XXq4GX_
+ Step 13: _XXGq4X_
+ Step 14: _XXGXq4_
+ Step 15: _XXGq8X_
+ Step 16: _XXq8GX_
+ Step 17: _Xq9XXX_
+ Step 18: _q9XXXX_
+ Step 19: q9_XXXX_
+ Step 20: _q0XXXX_
+ Step 21: _Xq0XXX_
+ Step 22: _XXq0XX_
+ Step 23: _XXXq0X_
+ Step 24: _XXXXq0_
+ Step 25: _XXXX_q10_
+ ('GCGC', ACCEPT, Valid complementary palindrome)
+
+=== Test 07: Input = 'AACCGGTT' (Expected: ACCEPT) ===
+ Step 00: q0AACCGGTT
+ Step 01: Xq1ACCGGTT
+ Step 02: XAq1CCGGTT
+ Step 03: XACq1CGGTT
+ Step 04: XACCq1GGTT
+ Step 05: XACCGq1GTT
+ Step 06: XACCGGq1TT
+ Step 07: XACCGGTq1T
+ Step 08: XACCGGTTq1_
+ Step 09: XACCGGTq5T_
+ Step 10: XACCGGq9TX_
+ Step 11: XACCGq9GTX_
+ Step 12: XACCq9GGTX_
+ Step 13: XACq9CGGTX_
+ Step 14: XAq9CCGGTX_
+ Step 15: Xq9ACCGGTX_
+ Step 16: q9XACCGGTX_
+ Step 17: q9_XACCGGTX_
+ Step 18: _q0XACCGGTX_
+ Step 19: _Xq0ACCGGTX_
+ Step 20: _XXq1CCGGTX_
+ Step 21: _XXCq1CGGTX_
+ Step 22: _XXCCq1GGTX_
+ Step 23: _XXCCGq1GTX_
+ Step 24: _XXCCGGq1TX_
+ Step 25: _XXCCGGTq1X_
+ Step 26: _XXCCGGTXq1_
+ Step 27: _XXCCGGTq5X_
+ Step 28: _XXCCGGq5TX_
+ Step 29: _XXCCGq9GXX_
+ Step 30: _XXCCq9GGXX_
+ Step 31: _XXCq9CGGXX_
+ Step 32: _XXq9CCGGXX_
+ Step 33: _Xq9XCCGGXX_
+ Step 34: _q9XXCCGGXX_
+ Step 35: q9_XXCCGGXX_
+ Step 36: _q0XXCCGGXX_
+ Step 37: _Xq0XCCGGXX_
+ Step 38: _XXq0CCGGXX_
+ Step 39: _XXXq4CGGXX_
+ Step 40: _XXXCq4GGXX_
+ Step 41: _XXXCGq4GXX_
+ Step 42: _XXXCGGq4XX_
+ Step 43: _XXXCGGXq4X_
+ Step 44: _XXXCGGXXq4_
+ Step 45: _XXXCGGXq8X_
+ Step 46: _XXXCGGq8XX_
+ Step 47: _XXXCGq8GXX_
+ Step 48: _XXXCq9GXXX_
+ Step 49: _XXXq9CGXXX_
+ Step 50: _XXq9XCGXXX_
+ Step 51: _Xq9XXCGXXX_
+ Step 52: _q9XXXCGXXX_
+ Step 53: q9_XXXCGXXX_
+ Step 54: _q0XXXCGXXX_
+ Step 55: _Xq0XXCGXXX_
+ Step 56: _XXq0XCGXXX_
+ Step 57: _XXXq0CGXXX_
+ Step 58: _XXXXq4GXXX_
+ Step 59: _XXXXGq4XXX_
+ Step 60: _XXXXGXq4XX_
+ Step 61: _XXXXGXXq4X_
+ Step 62: _XXXXGXXXq4_
+ Step 63: _XXXXGXXq8X_
+ Step 64: _XXXXGXq8XX_
+ Step 65: _XXXXGq8XXX_
+ Step 66: _XXXXq8GXXX_
+ Step 67: _XXXq9XXXXX_
+ Step 68: _XXq9XXXXXX_
+ Step 69: _Xq9XXXXXXX_
+ Step 70: _q9XXXXXXXX_
+ Step 71: q9_XXXXXXXX_
+ Step 72: _q0XXXXXXXX_
+ Step 73: _Xq0XXXXXXX_
+ Step 74: _XXq0XXXXXX_
+ Step 75: _XXXq0XXXXX_
+ Step 76: _XXXXq0XXXX_
+ Step 77: _XXXXXq0XXX_
+ Step 78: _XXXXXXq0XX_
+ Step 79: _XXXXXXXq0X_
+ Step 80: _XXXXXXXXq0_
+ Step 81: _XXXXXXXX_q10_
+ ('AACCGGTT', ACCEPT, Valid complementary palindrome)
+
+=== Test 08: Input = 'ATCGCGAT' (Expected: ACCEPT) ===
+ Step 00: q0ATCGCGAT
+ Step 01: Xq1TCGCGAT
+ Step 02: XTq1CGCGAT
+ Step 03: XTCq1GCGAT
+ Step 04: XTCGq1CGAT
+ Step 05: XTCGCq1GAT
+ Step 06: XTCGCGq1AT
+ Step 07: XTCGCGAq1T
+ Step 08: XTCGCGATq1_
+ Step 09: XTCGCGAq5T_
+ Step 10: XTCGCGq9AX_
+ Step 11: XTCGCq9GAX_
+ Step 12: XTCGq9CGAX_
+ Step 13: XTCq9GCGAX_
+ Step 14: XTq9CGCGAX_
+ Step 15: Xq9TCGCGAX_
+ Step 16: q9XTCGCGAX_
+ Step 17: q9_XTCGCGAX_
+ Step 18: _q0XTCGCGAX_
+ Step 19: _Xq0TCGCGAX_
+ Step 20: _XXq2CGCGAX_
+ Step 21: _XXCq2GCGAX_
+ Step 22: _XXCGq2CGAX_
+ Step 23: _XXCGCq2GAX_
+ Step 24: _XXCGCGq2AX_
+ Step 25: _XXCGCGAq2X_
+ Step 26: _XXCGCGAXq2_
+ Step 27: _XXCGCGAq6X_
+ Step 28: _XXCGCGq6AX_
+ Step 29: _XXCGCq9GXX_
+ Step 30: _XXCGq9CGXX_
+ Step 31: _XXCq9GCGXX_
+ Step 32: _XXq9CGCGXX_
+ Step 33: _Xq9XCGCGXX_
+ Step 34: _q9XXCGCGXX_
+ Step 35: q9_XXCGCGXX_
+ Step 36: _q0XXCGCGXX_
+ Step 37: _Xq0XCGCGXX_
+ Step 38: _XXq0CGCGXX_
+ Step 39: _XXXq4GCGXX_
+ Step 40: _XXXGq4CGXX_
+ Step 41: _XXXGCq4GXX_
+ Step 42: _XXXGCGq4XX_
+ Step 43: _XXXGCGXq4X_
+ Step 44: _XXXGCGXXq4_
+ Step 45: _XXXGCGXq8X_
+ Step 46: _XXXGCGq8XX_
+ Step 47: _XXXGCq8GXX_
+ Step 48: _XXXGq9CXXX_
+ Step 49: _XXXq9GCXXX_
+ Step 50: _XXq9XGCXXX_
+ Step 51: _Xq9XXGCXXX_
+ Step 52: _q9XXXGCXXX_
+ Step 53: q9_XXXGCXXX_
+ Step 54: _q0XXXGCXXX_
+ Step 55: _Xq0XXGCXXX_
+ Step 56: _XXq0XGCXXX_
+ Step 57: _XXXq0GCXXX_
+ Step 58: _XXXXq3CXXX_
+ Step 59: _XXXXCq3XXX_
+ Step 60: _XXXXCXq3XX_
+ Step 61: _XXXXCXXq3X_
+ Step 62: _XXXXCXXXq3_
+ Step 63: _XXXXCXXq7X_
+ Step 64: _XXXXCXq7XX_
+ Step 65: _XXXXCq7XXX_
+ Step 66: _XXXXq7CXXX_
+ Step 67: _XXXq9XXXXX_
+ Step 68: _XXq9XXXXXX_
+ Step 69: _Xq9XXXXXXX_
+ Step 70: _q9XXXXXXXX_
+ Step 71: q9_XXXXXXXX_
+ Step 72: _q0XXXXXXXX_
+ Step 73: _Xq0XXXXXXX_
+ Step 74: _XXq0XXXXXX_
+ Step 75: _XXXq0XXXXX_
+ Step 76: _XXXXq0XXXX_
+ Step 77: _XXXXXq0XXX_
+ Step 78: _XXXXXXq0XX_
+ Step 79: _XXXXXXXq0X_
+ Step 80: _XXXXXXXXq0_
+ Step 81: _XXXXXXXX_q10_
+ ('ATCGCGAT', ACCEPT, Valid complementary palindrome)
+
+=== Test 09: Input = 'ATCGATCG' (Expected: REJECT) ===
+ Step 00: q0ATCGATCG
+ Step 01: Xq1TCGATCG
+ Step 02: XTq1CGATCG
+ Step 03: XTCq1GATCG
+ Step 04: XTCGq1ATCG
+ Step 05: XTCGAq1TCG
+ Step 06: XTCGATq1CG
+ Step 07: XTCGATCq1G
+ Step 08: XTCGATCGq1_
+ Step 09: XTCGATCq5G_
+ Step 10: XTCGATCGq11_
+ ('ATCGATCG', REJECT, Unpaired base: expected complement 'T', found 'G')
+
+=== Test 10: Input = 'ATTA' (Expected: REJECT) ===
+ Step 00: q0ATTA
+ Step 01: Xq1TTA
+ Step 02: XTq1TA
+ Step 03: XTTq1A
+ Step 04: XTTAq1_
+ Step 05: XTTq5A_
+ Step 06: XTTAq11_
+ ('ATTA', REJECT, Unpaired base: expected complement 'T', found 'A')
+
+=== Test 11: Input = 'ACGTA' (Expected: REJECT) ===
+ Step 00: q0ACGTA
+ Step 01: Xq1CGTA
+ Step 02: XCq1GTA
+ Step 03: XCGq1TA
+ Step 04: XCGTq1A
+ Step 05: XCGTAq1_
+ Step 06: XCGTq5A_
+ Step 07: XCGTAq11_
+ ('ACGTA', REJECT, Unpaired base: expected complement 'T', found 'A' (odd length))
+
+=== Test 12: Input = '' (Expected: ACCEPT) ===
+ Step 00: q0_
+ Step 01: _q10_
+ ('', ACCEPT, Empty strand)
+
+All 12/12 test cases have passed.

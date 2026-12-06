@@ -42,6 +42,8 @@ class DNAPalindromeTM:
         delta = {}
         non_blank = ["A", "T", "G", "C", self.MARK]
 
+        # q0 marks leftmost unmarked base as X and branch to its scan state
+        # skips already marked X's to the right and accepts if only blanks remain
         delta[("q0", "A")] = ("q1", self.MARK, "R")
         delta[("q0", "T")] = ("q2", self.MARK, "R")
         delta[("q0", "G")] = ("q3", self.MARK, "R")
@@ -49,12 +51,16 @@ class DNAPalindromeTM:
         delta[("q0", self.MARK)] = ("q0", self.MARK, "R")
         delta[("q0", self.BLANK)] = ("q10", self.BLANK, "R")
 
+        # q1-q4 scan right past all non-blank symbols until the trailing blank,
+        # then step left to complemnent-checking state (q5-q8)
         scan_to_check = [("q1", "q5"), ("q2", "q6"), ("q3", "q7"), ("q4", "q8")]
         for scan_state, check_state in scan_to_check:
             for sym in non_blank:
                 delta[(scan_state, sym)] = (scan_state, sym, "R")
             delta[(scan_state, self.BLANK)] = (check_state, self.BLANK, "L")
 
+        # q5-q8 skip marked X's moving left, if the rightmost unmarked base matches 
+        # expected complement, mark it as X and rewind, otherwise reject
         for check_state, expected in self.EXPECTED_COMPLEMENT.items():
             for sym in ["A", "T", "G", "C", self.MARK, self.BLANK]:
                 if sym == expected:
@@ -98,10 +104,12 @@ class DNAPalindromeTM:
 
         trace.append(self._format_config(tape, head, state))
 
+        # run until machine enters either the accept or reject state
         while state not in (self.accept_state, self.reject_state):
             current_symbol = tape[head]
             next_state, write_symbol, direction = self.delta[(state, current_symbol)]
 
+            # determine reason whenever transitioning to the reject state
             if next_state == self.reject_state:
                 expected = self.EXPECTED_COMPLEMENT.get(state)
                 if current_symbol == self.BLANK:
@@ -113,10 +121,11 @@ class DNAPalindromeTM:
                 else:
                     reason = f"No valid transition from ({state}, '{current_symbol}')"
 
-            # rewrite the current cell and update state
+            # rewrite the current tape cell and update state
             tape[head] = write_symbol
             state = next_state
 
+            # move the tape head, dynamically extend the tape with blanks if more space is needed
             if direction == "R":
                 head += 1
                 if head == len(tape):

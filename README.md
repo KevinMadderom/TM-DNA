@@ -1,4 +1,4 @@
-# TM-M-B-S: Turing Machine for DNA Complementary Palindrome Recognition
+# TM-Madderom-Bina-Sauter: Turing Machine for DNA Complementary Palindrome Recognition
 CSCI 435: Formal Languages and Automata, Fall 2026
 
 ## Team
@@ -26,7 +26,10 @@ The simulator:
 | Number of states | 12 (including the reject state) |
 
 ## Requirements
--Python 3.8 or higher
+- Python 3.8 or higher
+
+## Output
+- Results of the 12 test strings are written to `output-Madderom-Bina-Sauter.txt` in the format `(Input_string, Output, Reason)`
 
 ## How to Run
 - Clone or unzip project folder and navigate to it:
